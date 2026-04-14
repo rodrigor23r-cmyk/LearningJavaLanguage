@@ -175,18 +175,27 @@ public class App {
 		 * */
 		
 		for (int i = 0; i <= TOTAL_ELEMENTOS - 1; i++) {
-		
-				
+			
 			numerosEnteros[i] = i + 1;
 			if (numerosEnteros[i]%2 == 0) {
 				System.out.println(numerosEnteros[i]);
 			}
-			
 		}
 		// System.out.println(numerosEnteros);
 		for (int numeroEntero : numerosEnteros) {
 			System.out.println(numeroEntero);
 		}
+		int contador = 0;
+		for (int numeroEntero : numerosEnteros) {
+			
+			if (numeroEntero % 2 != 0) {
+				
+				System.out.println(numeroEntero);
+				contador++;
+			}
+			
+		}
+		System.out.println(contador);
 	}
 }
 
