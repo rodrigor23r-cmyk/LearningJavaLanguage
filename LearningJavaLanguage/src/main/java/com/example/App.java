@@ -5,7 +5,7 @@ import java.time.Month;
 
 public class App {
 	
-	static final int TOTAL_ELEMENTOS = 10;
+	static final int TOTAL_ELEMENTOS = 100;
 
 	public static void main(String[] args) {
 
@@ -175,10 +175,18 @@ public class App {
 		 * */
 		
 		for (int i = 0; i <= TOTAL_ELEMENTOS - 1; i++) {
-			
-			numerosEnteros[i] = i + 1;
-		}
 		
+				
+			numerosEnteros[i] = i + 1;
+			if (numerosEnteros[i]%2 == 0) {
+				System.out.println(numerosEnteros[i]);
+			}
+			
+		}
+		// System.out.println(numerosEnteros);
+		for (int numeroEntero : numerosEnteros) {
+			System.out.println(numeroEntero);
+		}
 	}
 }
 
